@@ -70,6 +70,8 @@ cp "$TMP/doc/ontology.jsonld" "$OUT/ontology/download/cvl-ontology.jsonld"
 cp "$TMP/doc/ontology.nt" "$OUT/ontology/download/cvl-ontology.nt"
 cp "$PKG"/validation/{robot_report.html,robot_report.tsv,owl2_dl_profile.txt,reasoner_hermit.log} \
   "$OUT/ontology/validation/"
+# Pellet check of the deposited file, run after the deposit (not part of it): kept with the site sources
+cp pages/ontology/validation/reasoner_pellet.log "$OUT/ontology/validation/"
 # Serve files as they are (no Jekyll processing)
 touch "$OUT/.nojekyll"
 rm -rf "$TMP"

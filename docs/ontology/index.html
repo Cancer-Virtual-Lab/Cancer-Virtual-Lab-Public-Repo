@@ -201,7 +201,7 @@
       <div class="section-head reveal">
         <span class="eyebrow">Validation</span>
         <h2>Validation reports</h2>
-        <p>Quality report, OWL 2 DL profile and logical consistency, produced by ROBOT and HermiT.</p>
+        <p>Quality report, OWL 2 DL profile and logical consistency, produced by ROBOT, HermiT and Pellet.</p>
       </div>
       <div class="acc shell reveal">
         <div class="core">
@@ -234,9 +234,10 @@
           <details>
             <summary><span>Consistency check</span><span class="badge ok">Consistent</span></summary>
             <div class="panel">
-              <p>Reasoned with HermiT (<code>robot reason --reasoner hermit</code>): the ontology is consistent and
-              has no unsatisfiable classes.</p>
+              <p>Reasoned with two independent reasoners, HermiT (<code>robot reason --reasoner hermit</code>) and
+              Pellet 2.3.1: both find the ontology consistent, with no unsatisfiable classes.</p>
               <pre data-src="validation/reasoner_hermit.log">validation/reasoner_hermit.log</pre>
+              <pre data-src="validation/reasoner_pellet.log">validation/reasoner_pellet.log</pre>
             </div>
           </details>
         </div>
