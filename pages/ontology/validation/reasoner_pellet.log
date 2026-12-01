@@ -1,9 +1,9 @@
 CVL-O consistency check with Pellet
 ====================================
 Ontology:   Cancer Virtual Lab Ontology (CVL-O), version 1.1.0
-            http://irst.emr.it/cvl/  -  https://doi.org/10.5281/zenodo.23762955
-File:       cvl_ontology.owl as deposited on Zenodo
-            sha256 87a9686a5a1d089757a9f739d54ac19951f3feabc946c9bf69e144a4d1442df7
+            http://irst.emr.it/cvl/
+File:       cvl-ontology.owl, as downloadable from this page (download/cvl-ontology.owl)
+            sha256 9d7dd6f12382a9086718fce868a85b3f50f4a4435fc6858ffa6503d398a30f05
 Reasoner:   Pellet 2.3.1 (bundled with Owlready2 0.47), OpenJDK 17
 Task:       realize (classification, consistency, unsatisfiable classes)
 Date:       2026-12-01
