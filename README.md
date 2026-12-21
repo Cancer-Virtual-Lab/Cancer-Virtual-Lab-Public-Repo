@@ -23,7 +23,7 @@ CVLO_PACKAGE="/path/to/CVL-O Ontology" WIDOCO_JAR=/path/to/widoco.jar scripts/bu
 ```
 
 `CVLO_PACKAGE` is the CVL-O folder of the reproducibility package
-(<https://doi.org/10.5281/zenodo.23762955>), which contains `ontology/` and
+(<https://doi.org/10.5281/zenodo.23762954>), which contains `ontology/` and
 `validation/`. Set `JAVA` if `java` is not on the `PATH`.
 
 GitHub Pages serves the `docs/` folder of the `main` branch
